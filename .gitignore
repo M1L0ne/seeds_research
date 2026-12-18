@@ -1,0 +1,7 @@
+/processed_images.zip
+/foreground_masks.zip
+/research_seeds_submit.zip
+/stages_png.zip
+__pycache__/
+.venv/
+~$*.docx
