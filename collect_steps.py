@@ -1,4 +1,3 @@
-# Запуск main.py обучает обе модели. Далее сохраняем промежуточные результаты для рисунков.
 import main as m
 import numpy as np
 import torch
